@@ -1,0 +1,8 @@
+[
+  {"agent_id": "disputes-triage", "name": "Disputes Triage Agent",
+   "tools": ["case-db", "policy-rag"], "data_access": ["financial"], "owner": "payments-platform"},
+  {"agent_id": "kyc-summarizer", "name": "KYC Summarizer",
+   "tools": ["doc-store"], "data_access": ["pii"], "owner": "onboarding"},
+  {"agent_id": "report-writer", "name": "Internal Report Writer",
+   "tools": ["wiki"], "data_access": ["internal"], "owner": "finops"}
+]

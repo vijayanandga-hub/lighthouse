@@ -1,0 +1,6 @@
+[
+  {"agent_id": "disputes-triage", "name": "Disputes Triage Agent",
+   "tools": ["case-db", "policy-rag", "email-send"], "data_access": ["financial"]},
+  {"agent_id": "market-data-helper", "name": "Market Data Helper",
+   "tools": ["market-feed"], "data_access": ["internal"]}
+]

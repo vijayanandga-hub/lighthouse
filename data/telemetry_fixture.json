@@ -1,0 +1,10 @@
+[
+  {"agent_id": "disputes-triage", "name": "Disputes Triage Agent",
+   "tools": ["case-db", "policy-rag"], "data_access": ["financial"], "has_audit_trail": true},
+  {"agent_id": "kyc-summarizer", "name": "KYC Summarizer",
+   "tools": ["doc-store"], "data_access": ["pii"], "has_audit_trail": false},
+  {"agent_id": "collections-bot", "name": "Collections Outreach Bot",
+   "tools": ["customer-db", "sms-send"], "data_access": ["pii", "financial"], "has_audit_trail": false},
+  {"agent_id": "trade-recon-helper", "name": "Trade Recon Helper",
+   "tools": ["ledger-db"], "data_access": ["financial"], "has_audit_trail": false}
+]
